@@ -1,10 +1,31 @@
-If you have the time prior to the course, there are several things you can can do to get prepared. These items are mostly getting accounts with web services. There is also a full list of software we plan to use in the event you wish to use your own computer.
+
+This course will teach core computing skills as well as project specific approaches. Each student will be developing and completing a research project targeting journal article submission by the end of the Quarter. There will be an emphasis on developing habits that increase automation which in turn will facilitate reproducibility. The course primary course platform will be GitHub, with each student creating their own repository.
+
+## Textbook
+> [Bioinformatics Data Skills](https://www.amazon.com/Bioinformatics-Data-Skills-Reproducible-Research/dp/1449367372/ref=sr_1_1?ie=UTF8&qid=1474913416&sr=8-1&keywords=Bioinformatics+Data+Skills):
+> Reproducible and Robust Research with Open Source Tools     
+> By Vince Buffalo           
+> Publisher: O'Reilly Media           
+> Final Release Date: July 2015          
+> Pages: 538
+
+* [The Supplementary Material Repository for Bioinformatics Data Skills](https://github.com/vsbuffalo/bds-files)
+
+
+###Other educational resources
+
+- [Sofware Carpentry Lessons](http://software-carpentry.org/lessons.html)
+- [RNA-Seq Methods and Algorithms](https://www.youtube.com/playlist?list=PL-0S9LiUi0vhjynujVZw34RKmUo6vPmVd) (2015 iPlant Workshop @ UC Davis)
+
+---
+
+##Getting Started
 
 ###Please get an account with following online services:
 
 * [GitHub](https://github.com)
-* [iPlant](http://www.iplantcollaborative.org)
-* [SQLShare](https://sqlshare.escience.washington.edu) _Google Account needed_
+* [Cyverse](http://www.cyverse.org/)
+* [SQLShare](https://sqlshare.escience.washington.edu) 
 * [SageMath Cloud](https://cloud.sagemath.com) 
 * [Galaxy](https://usegalaxy.org)
 
@@ -19,14 +40,14 @@ If you have the time prior to the course, there are several things you can can d
 
 
 ##Computing Environments and Software
-This course will be taught using lab computers or personal computers of students. This approach (as opposed to using virtual machines in the cloud) has its disadvantages and advantages.  All lab computers should already have the below software installed. **If you are using your own computer here is a list of the software we will be using.** 
+This course will be taught using personal computers of students. This approach (as opposed to using virtual machines in the cloud) has its disadvantages and advantages.  
 
- Any modern laptop should work fine. There will be some analysis that we will not complete during the course (given time constraints), however students should be able to clearly understand how to carryout the analysis. We will also be introducing students to cloud based options. Generally speaking, what we will be doing is more straightforward to do on Unix based machines, (Linux and MacOSx) though we will also show students  Windows-centric solutions.
+Any modern laptop should work fine. There will be some analysis that we will not complete during the course (given time constraints), however students should be able to clearly understand how to carryout the analysis. We will also be introducing students to cloud based options. Generally speaking, what we will be doing is more straightforward to do on Unix based machines, (Linux and MacOSx) though we will also show students Windows-centric solutions.
 
 ---
 
 ### Text Editors
-A good text editor will be very useful. Ther are several built in options with nano recommended by [Software Carpentry](https://software-carpentry.org/). For this course I suggest stand alone applications. 
+A good text editor will be very useful. There are several built in options with nano recommended by [Software Carpentry](https://software-carpentry.org/). For this course I suggest stand alone applications. 
 
 **Windows**
 
@@ -37,7 +58,7 @@ A good text editor will be very useful. Ther are several built in options with n
 **Mac OS X**
 
 - [Text Wrangler](http://www.barebones.com/products/textwrangler/)
--  [Sublime Text](http://www.sublimetext.com/)
+- [Sublime Text](http://www.sublimetext.com/)
 
 
 **Linux**    
@@ -169,23 +190,9 @@ Here is a list of free web services we will likely use during the course
 
 ---
 
-###Recommended Reading Material 
-(not required for course)
-
-> [Bioinformatics Data Skills](http://shop.oreilly.com/product/0636920030157.do):
-> Reproducible and Robust Research with Open Source Tools     
-> By Vince Buffalo           
-> Publisher: O'Reilly Media           
-> Final Release Date: July 2015          
-> Pages: 538
-
-* [The Supplementary Material Repository for Bioinformatics Data Skills](https://github.com/vsbuffalo/bds-files)
 
 
 
 ---
 
-###Other educational resources
 
-- [Sofware Carpentry Lessons](http://software-carpentry.org/lessons.html)
-- [RNA-Seq Methods and Algorithms](https://www.youtube.com/playlist?list=PL-0S9LiUi0vhjynujVZw34RKmUo6vPmVd) (2015 iPlant Workshop @ UC Davis)
