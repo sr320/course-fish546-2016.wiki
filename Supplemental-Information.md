@@ -12,13 +12,13 @@ _Background_
 
 
 
+---
 
-
-# General 
+# Generic
 
 
 ### Videos
-Victoria gave a nice talk on "Implementing Reproducibility in Computational Science" at the SIAM Annual meeting this summer -- audio and slides are available at
+A nice talk on "Implementing Reproducibility in Computational Science" at the SIAM Annual meeting this summer -- audio and slides are available at
      https://www.pathlms.com/siam/courses/3028/sections/4128/video_presentations/31361
      
 ### Tweets
