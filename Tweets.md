@@ -1,2 +1,0 @@
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">RNA-Seq DGE bioinformatics for beginners:<br><br>Kallisto/Salmon<br>tximport (counts/normalize)<br>edgeR<br><br>Done.</p>&mdash; Mick Watson (@BioMickWatson) <a href="https://twitter.com/BioMickWatson/status/774165718359089153">September 9, 2016</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>

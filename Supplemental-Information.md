@@ -7,3 +7,44 @@ _Background_
 
 
 # Week One
+
+
+
+
+
+
+
+# General 
+
+
+### Videos
+Victoria gave a nice talk on "Implementing Reproducibility in Computational Science" at the SIAM Annual meeting this summer -- audio and slides are available at
+     https://www.pathlms.com/siam/courses/3028/sections/4128/video_presentations/31361
+     
+### Tweets
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">RNA-Seq DGE bioinformatics for beginners:<br><br>Kallisto/Salmon<br>tximport (counts/normalize)<br>edgeR<br><br>Done.</p>&mdash; Mick Watson (@BioMickWatson) <a href="https://twitter.com/BioMickWatson/status/774165718359089153">September 9, 2016</a></blockquote>
+<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+### Software
+https://github.com/rachelss/SISRS
+
+
+https://github.com/pinin4fjords/shinyngs - Shiny apps for NGS etc based on reusable components created using Shiny modules
+
+
+## Papers
+### Reproducibility and Code 
+
+
+[Good Enough Practices in Scientific Computing](http://arxiv.org/abs/1609.00037)
+
+[Elevating The Status of Code in Ecology](http://www.sciencedirect.com/science/article/pii/S0169534715002906)
+
+[Full Computational Reproducibility in Biological Science: Methods, Software and a Case Study in Protein Biology](http://arxiv.org/abs/1608.06897)
+
+
+[Why scientists must share their research code](http://www.nature.com/news/why-scientists-must-share-their-research-code-1.20504)
+
+
+### Epigenetics 
+[NOAA Readings](https://drive.google.com/drive/folders/0BzIYkKcCqVZfbG5qSlMyNlFjb1E?usp=sharing)
