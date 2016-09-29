@@ -11,6 +11,14 @@ This course will teach core computing skills as well as project specific approac
 * [The Supplementary Material Repository for Bioinformatics Data Skills](https://github.com/vsbuffalo/bds-files)
 
 
+## Grading
+- Quizzes (10*3) = 30
+- Project Progress (10*3) = 30
+- Draft Product (Week 5) = 15
+- Final Product (Week 10) = 25     
+➡️ [_conversion_](https://raw.githubusercontent.com/sr320/LabDocs/master/GradeScale.txt)
+
+
 ###Other educational resources
 
 - [Sofware Carpentry Lessons](http://software-carpentry.org/lessons.html)
