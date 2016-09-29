@@ -42,11 +42,6 @@ Th	9:30-11:20	FSH 213
 ➡️ [_conversion_](https://raw.githubusercontent.com/sr320/LabDocs/master/GradeScale.txt)
 
 
-###Other educational resources
-
-- [Sofware Carpentry Lessons](http://software-carpentry.org/lessons.html)
-
-
 ---
 
 ##Getting Started
