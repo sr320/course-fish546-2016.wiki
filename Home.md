@@ -98,6 +98,11 @@ A good text editor will be very useful. There are several built in options with 
 ### Markdown Editors
 We will use [Markdown](https://help.github.com/articles/markdown-basics/).  Below are some recommended editors. Text editors above would also work.
 
+**Multi-Platform**
+
+- [Haroopad](http://pad.haroopress.com/)
+
+
 **Browser-based**
 
 - Jupyter will work - see below.
