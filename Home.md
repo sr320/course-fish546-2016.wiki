@@ -19,7 +19,7 @@ This course will teach core computing skills as well as project specific approac
 
 
 ## Textbook
-> [Bioinformatics Data Skills](https://www.amazon.com/Bioinformatics-Data-Skills-Reproducible-Research/dp/1449367372/ref=sr_1_1?ie=UTF8&qid=1474913416&sr=8-1&keywords=Bioinformatics+Data+Skills):
+> [Bioinformatics Data Skills](https://www.amazon.com/Bioinformatics-Data-Skills-Reproducible-Research/dp/1449367372/:
 > Reproducible and Robust Research with Open Source Tools     
 > By Vince Buffalo           
 > Publisher: O'Reilly Media           
