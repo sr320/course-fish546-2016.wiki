@@ -1,5 +1,22 @@
 This course will teach core computing skills as well as project specific approaches. Each student will be developing and completing a research project targeting journal article submission by the end of the Quarter. There will be an emphasis on developing habits that increase automation which in turn will facilitate reproducibility. The course primary course platform will be GitHub, with each student creating their own repository.
 
+
+| Week | Description | Reading |  Quiz
+| ------ | ----------- | ------ | ----------- |
+| zero   | Biology, Course Framework, Getting set-up   |  Preface xiii-xxv; How to Learn Bioinformatics 1-18 | [Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%200%22%20)
+| one   | Bash, Git, Project Set-up |  Setting Up and Managing a Bioinformatics Project 21-35; Remedial Unix Shell 37-54 |  [Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%201%22%20)
+| two | Jupyter, Annotation  | 
+| three   | RNA-seq  |
+| four  | lncRNA  | 
+| five | Proteomics  |
+| six   | DNA methylation  |
+| seven   | Genome Browser  | 
+| eight | SNP-GBS/RAD  |
+| nine   | Projects  |
+| ten  | Projects  |
+
+
+
 ## Textbook
 > [Bioinformatics Data Skills](https://www.amazon.com/Bioinformatics-Data-Skills-Reproducible-Research/dp/1449367372/ref=sr_1_1?ie=UTF8&qid=1474913416&sr=8-1&keywords=Bioinformatics+Data+Skills):
 > Reproducible and Robust Research with Open Source Tools     
