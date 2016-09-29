@@ -41,7 +41,7 @@ This course will teach core computing skills as well as project specific approac
 ###Other educational resources
 
 - [Sofware Carpentry Lessons](http://software-carpentry.org/lessons.html)
-- [RNA-Seq Methods and Algorithms](https://www.youtube.com/playlist?list=PL-0S9LiUi0vhjynujVZw34RKmUo6vPmVd) (2015 iPlant Workshop @ UC Davis)
+
 
 ---
 
