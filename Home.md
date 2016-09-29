@@ -31,8 +31,8 @@ This course will teach core computing skills as well as project specific approac
 [@uw](https://drive.google.com/a/uw.edu/file/d/0BwVK83sm6XQGWGNZUmlLckdZU1E/view?usp=sharing)
 
 ## Grading
-- Quizzes (10*3) = 30
-- Project Progress (10*3) = 30
+- Quizzes (10✖️3) = 30  **DUE Friday Midnight**
+- Project Progress (10✖️3) = 30 **DUE Friday Midnight** 
 - Draft Product (Week 5) = 15
 - Final Product (Week 10) = 25     
 ➡️ [_conversion_](https://raw.githubusercontent.com/sr320/LabDocs/master/GradeScale.txt)
