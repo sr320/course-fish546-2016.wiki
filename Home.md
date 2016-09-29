@@ -10,6 +10,7 @@ This course will teach core computing skills as well as project specific approac
 
 * [The Supplementary Material Repository for Bioinformatics Data Skills](https://github.com/vsbuffalo/bds-files)
 
+[@uw](https://drive.google.com/a/uw.edu/file/d/0BwVK83sm6XQGWGNZUmlLckdZU1E/view?usp=sharing)
 
 ## Grading
 - Quizzes (10*3) = 30
