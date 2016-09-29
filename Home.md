@@ -15,6 +15,7 @@ This course will teach core computing skills as well as project specific approac
 | nine   | Projects  |
 | ten  | Projects  |
 
+🔺 _subject to change based on guest availability_
 
 
 ## Textbook
