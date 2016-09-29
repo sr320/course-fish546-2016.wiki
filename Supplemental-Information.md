@@ -2,7 +2,7 @@
 
 # Week Zero
 
-_Background_
+_Background_      
 [<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Lodish_et_al_2000_Gene_Expression_-_YouTube_1D9C45C3.png" alt="Lodish_et_al_2000_Gene_Expression_-_YouTube_1D9C45C3.png"/>](https://youtu.be/bk7PW1FKMTI)
 
 
@@ -18,8 +18,10 @@ _Background_
 
 
 ### Videos
-A nice talk on "Implementing Reproducibility in Computational Science" at the SIAM Annual meeting this summer -- audio and slides are available at
-     https://www.pathlms.com/siam/courses/3028/sections/4128/video_presentations/31361
+- A nice talk on "Implementing Reproducibility in Computational Science" at the SIAM Annual meeting this summer -- audio and slides are available at
+https://www.pathlms.com/siam/courses/3028/sections/4128/video_presentations/31361
+
+- [RNA-Seq Methods and Algorithms](https://www.youtube.com/playlist?list=PL-0S9LiUi0vhjynujVZw34RKmUo6vPmVd) (2015 iPlant Workshop @ UC Davis)
      
 ### Tweets
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">RNA-Seq DGE bioinformatics for beginners:<br><br>Kallisto/Salmon<br>tximport (counts/normalize)<br>edgeR<br><br>Done.</p>&mdash; Mick Watson (@BioMickWatson) <a href="https://twitter.com/BioMickWatson/status/774165718359089153">September 9, 2016</a></blockquote>
