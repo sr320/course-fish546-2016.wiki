@@ -2,3 +2,13 @@ Week 0
 
 - [Notes](http://sr320.github.io/course-fish546-2016/00-Notes/)
 - [Quiz](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20milestone%3A%22Week%200%22%20)
+
+Week 1
+
+- [Notes](http://sr320.github.io/course-fish546-2016/01-Notes/)
+- Quiz
+
+
+---
+
+### [Grades](https://catalyst.uw.edu/gradebook/sr320/99276)
