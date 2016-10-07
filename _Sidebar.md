@@ -12,3 +12,10 @@ Week 1
 ---
 
 ### [Grades](https://catalyst.uw.edu/gradebook/sr320/99276)
+
+---
+
+### Class Repos
+
+- [hputnam](https://github.com/hputnam/Oly_Oyster_DNA_Methylation)
+- [yaaminiv](https://github.com/yaaminiv/yaaminiv-fish546-2016)
