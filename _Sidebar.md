@@ -27,3 +27,5 @@ Week 2
 - [hputnam](https://github.com/hputnam/Oly_Oyster_DNA_Methylation)
 - [yaaminiv](https://github.com/yaaminiv/yaaminiv-fish546-2016)
 - [mmiddleton](https://github.com/mmiddleton/mmiddleton-fish546)
+- [mfisher5](https://github.com/mfisher5/mf-fish546-2016)
+- [nclowell](https://github.com/nclowell/student-fish546-2016)
