@@ -33,6 +33,8 @@ https://www.pathlms.com/siam/courses/3028/sections/4128/video_presentations/3136
 ### Software
 https://github.com/rachelss/SISRS
 
+http://nucleotid.es/assemblers/
+
 
 https://github.com/pinin4fjords/shinyngs - Shiny apps for NGS etc based on reusable components created using Shiny modules
 
