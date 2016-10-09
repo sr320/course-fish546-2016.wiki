@@ -18,6 +18,7 @@ _Background_
 
 - [Sofware Carpentry Lessons](http://software-carpentry.org/lessons.html)
 
+- [Unix Half Day w/videos: Titus Brown (instructor)](https://dib-training.readthedocs.io/en/pub/2016-10-06-shell-halfday.html)
 
 
 ### Videos
@@ -30,11 +31,15 @@ https://www.pathlms.com/siam/courses/3028/sections/4128/video_presentations/3136
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">RNA-Seq DGE bioinformatics for beginners:<br><br>Kallisto/Salmon<br>tximport (counts/normalize)<br>edgeR<br><br>Done.</p>&mdash; Mick Watson (@BioMickWatson) <a href="https://twitter.com/BioMickWatson/status/774165718359089153">September 9, 2016</a></blockquote>
 <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Looks like SeqKit provides some nice FASTA/Q manipulation tools <a href="https://t.co/GpDxcqZJKF">https://t.co/GpDxcqZJKF</a> <a href="https://t.co/9nrj2t36dZ">pic.twitter.com/9nrj2t36dZ</a></p>&mdash; Stephen Turner (@genetics_blog) <a href="https://twitter.com/genetics_blog/status/784137877584285696">October 6, 2016</a></blockquote>
+<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
 ### Software
 https://github.com/rachelss/SISRS
 
 http://nucleotid.es/assemblers/
 
+https://blog.rstudio.org/2016/10/05/r-notebooks/
 
 https://github.com/pinin4fjords/shinyngs - Shiny apps for NGS etc based on reusable components created using Shiny modules
 
@@ -51,6 +56,7 @@ Trimming adapter sequences - is it necessary?  - https://www.biostars.org/p/2121
 ## Papers
 ### Reproducibility and Code 
 
+[The hard road to reproducibility](http://science.sciencemag.org/content/354/6308/142)
 
 [Good Enough Practices in Scientific Computing](http://arxiv.org/abs/1609.00037)
 
@@ -70,3 +76,7 @@ Trimming adapter sequences - is it necessary?  - https://www.biostars.org/p/2121
 
 [lncScore: alignment-free identification of long noncoding RNA from assembled novel transcripts](http://www.nature.com/articles/srep34838)
 
+
+## Presentations
+
+http://uwescience.github.io/reproducible/presentations.html
