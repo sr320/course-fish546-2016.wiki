@@ -1,12 +1,10 @@
 
 
-# Week Zero
+
 
 _Background_      
 [<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Lodish_et_al_2000_Gene_Expression_-_YouTube_1D9C45C3.png" alt="Lodish_et_al_2000_Gene_Expression_-_YouTube_1D9C45C3.png"/>](https://youtu.be/bk7PW1FKMTI)
 
-
-# Week One
 
 
 
@@ -14,7 +12,6 @@ _Background_
 
 ---
 
-# Generic
 
 
 ### Courses
@@ -65,3 +62,9 @@ Trimming adapter sequences - is it necessary?  - https://www.biostars.org/p/2121
 
 ### Epigenetics 
 [NOAA Readings](https://drive.google.com/drive/folders/0BzIYkKcCqVZfbG5qSlMyNlFjb1E?usp=sharing)
+
+
+### Methods
+
+[lncScore: alignment-free identification of long noncoding RNA from assembled novel transcripts](http://www.nature.com/articles/srep34838)
+
