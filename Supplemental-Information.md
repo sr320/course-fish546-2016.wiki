@@ -45,6 +45,8 @@ https://github.com/pinin4fjords/shinyngs - Shiny apps for NGS etc based on reusa
 
 ### Blog Posts
 
+GitHub for Science - http://www.nature.com/news/democratic-databases-science-on-github-1.20719
+
 Manipulating big TSV files in the Unix terminal - http://thegenomefactory.blogspot.com.au/2016/09/manipulating-big-tsv-files-in-unix.html
 
 
