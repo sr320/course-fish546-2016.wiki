@@ -26,6 +26,10 @@ _Background_
 https://www.pathlms.com/siam/courses/3028/sections/4128/video_presentations/31361
 
 - [RNA-Seq Methods and Algorithms](https://www.youtube.com/playlist?list=PL-0S9LiUi0vhjynujVZw34RKmUo6vPmVd) (2015 iPlant Workshop @ UC Davis)
+
+_I created a two part series for installing BLAST on a Mac_.
+- [Part 1](https://uw.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e753f49a-e371-482a-8c56-297f115c8a56)
+- [Part 2](https://uw.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=61943995-45c6-46a2-9976-aadc6f42e43b)
      
 ### Tweets
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">RNA-Seq DGE bioinformatics for beginners:<br><br>Kallisto/Salmon<br>tximport (counts/normalize)<br>edgeR<br><br>Done.</p>&mdash; Mick Watson (@BioMickWatson) <a href="https://twitter.com/BioMickWatson/status/774165718359089153">September 9, 2016</a></blockquote>
