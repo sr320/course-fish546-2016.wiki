@@ -27,7 +27,7 @@ Week 3
 - [jldimond](https://github.com/jldimond/jldimond-fish546-2016)
 - [mfisher5](https://github.com/mfisher5/mf-fish546-2016)
 - [nclowell](https://github.com/nclowell/student-fish546-2016)
-- [laurahspencer](https://github.com/laurahspencer/FISH-546-Bioinformatics)
+- [laurahspencer](https://github.com/laurahspencer/546-Bioinformatics)
 - [Ellior2](https://github.com/Ellior2/Fish-546-Bioinformatics)
 - [MeganEDuffy](https://github.com/MeganEDuffy/FISH-546)
 - [sr320](https://github.com/sr320/student-fish546-2016)
