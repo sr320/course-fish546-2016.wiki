@@ -26,7 +26,7 @@ Week 3
 - [aspanjer](https://github.com/aspanjer/RNAseq_Coho)
 - [jldimond](https://github.com/jldimond/jldimond-fish546-2016)
 - [mfisher5](https://github.com/mfisher5/mf-fish546-2016)
-- [nclowell](https://github.com/nclowell/student-fish546-2016)
+- [nclowell](https://github.com/nclowell/FISH546)
 - [laurahspencer](https://github.com/laurahspencer/546-Bioinformatics)
 - [Ellior2](https://github.com/Ellior2/Fish-546-Bioinformatics)
 - [MeganEDuffy](https://github.com/MeganEDuffy/FISH-546)
