@@ -13,7 +13,7 @@ Th	9:30-11:20	FSH 213
 | [three](http://sr320.github.io/course-fish546-2016/03-Notes/)   | Projects  |  Working with Sequence Data 339-354 | [Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%203%22%20)
 | [four](http://sr320.github.io/course-fish546-2016/04-Notes/)  | RNA-seq  | Git for Scientists 67-83 | [Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%204%22%20)
 | [five](http://owl.fish.washington.edu/fish546/course-fish546-2016_ncRNA_CGE.pptx) | [lncRNA miRNA](https://github.com/sr320/course-fish546-2016/tree/master/05-Notes/papers)  | Working with Remote Machines 57-66 | [Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%205%22%20)
-| [six](http://sr320.github.io/course-fish546-2016/06-Notes/)   | DNA methylation  |  |[Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%206%22%20)
+| [six](http://sr320.github.io/course-fish546-2016/06-Notes/)   | DNA methylation  | [Gavery Slides](https://github.com/sr320/course-fish546-2016/blob/master/06-Notes/Bioinformatics_PartB_Bioinformatics.pdf) |[Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%206%22%20)
 | seven   | Genome Browser  |  Working with Alignment Data 355-383, Working with Range Data 263-338
 | eight | SNP-GBS/RAD  |
 | nine   | Projects  |
