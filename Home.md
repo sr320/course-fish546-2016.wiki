@@ -16,7 +16,7 @@ Th	9:30-11:20	FSH 213
 | [six](http://sr320.github.io/course-fish546-2016/06-Notes/)   | DNA methylation  | [Gavery Slides](https://github.com/sr320/course-fish546-2016/blob/master/06-Notes/Bioinformatics_PartB_Bioinformatics.pdf) |[Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%206%22%20)
 | [seven](http://sr320.github.io/course-fish546-2016/07-Notes/)   | Genome Browser  |  Working with Alignment Data 355-383, Working with Range Data 329-338 |[Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%207%22%20)
 | eight | Holiday  |  :turkey: :turkey: 🌽 🍰 💻 
-| [nine]((http://sr320.github.io/course-fish546-2016/09-Notes/)  | SNP |
+| [nine](http://sr320.github.io/course-fish546-2016/09-Notes/)  | SNP |
 | ten  | Projects  |
 
 🔺 _subject to change based on guest availability_
