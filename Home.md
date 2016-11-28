@@ -15,7 +15,7 @@ Th	9:30-11:20	FSH 213
 | [five](http://owl.fish.washington.edu/fish546/course-fish546-2016_ncRNA_CGE.pptx) | [lncRNA miRNA](https://github.com/sr320/course-fish546-2016/tree/master/05-Notes/papers)  | Working with Remote Machines 57-66 | [Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%205%22%20)
 | [six](http://sr320.github.io/course-fish546-2016/06-Notes/)   | DNA methylation  | [Gavery Slides](https://github.com/sr320/course-fish546-2016/blob/master/06-Notes/Bioinformatics_PartB_Bioinformatics.pdf) |[Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%206%22%20)
 | [seven](http://sr320.github.io/course-fish546-2016/07-Notes/)   | Genome Browser  |  Working with Alignment Data 355-383, Working with Range Data 329-338 |[Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%207%22%20)
-| eight | Holiday  |
+| eight | Holiday  |  :turkey: :turkey: 🌽 🍰 
 | nine   | SNP |
 | ten  | Projects  |
 
