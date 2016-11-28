@@ -1,15 +1,15 @@
 
-Week 5
+Week 7
 
-- [Notes](http://sr320.github.io/course-fish546-2016/05-Notes/)
-- [Quiz](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20milestone%3A%22Week%205%22%20label%3Aquiz%20)
-- [Project](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3Aproject-progress%20milestone%3A%22Week%205%22%20)
+- [Notes](http://sr320.github.io/course-fish546-2016/07-Notes/)
+- [Quiz](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20milestone%3A%22Week%207%22%20label%3Aquiz%20)
+- [Project](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3Aproject-progress%20milestone%3A%22Week%207%22%20)
 
-Week 6
+Week 8
 
-- [Notes](http://sr320.github.io/course-fish546-2016/06-Notes/)
-- [Quiz](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20milestone%3A%22Week%206%22%20label%3Aquiz%20)
-- [Project](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3Aproject-progress%20milestone%3A%22Week%206%22%20)
+- [Notes](http://sr320.github.io/course-fish546-2016/08-Notes/)
+- [Quiz](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20milestone%3A%22Week%208%22%20label%3Aquiz%20)
+- [Project](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3Aproject-progress%20milestone%3A%22Week%208%22%20)
 
 
 ---
