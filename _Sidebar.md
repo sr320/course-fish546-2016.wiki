@@ -7,7 +7,7 @@ Week 7
 
 Week 9
 
-- [Notes](http://sr320.github.io/course-fish546-2016/08-Notes/)
+- [Notes](http://sr320.github.io/course-fish546-2016/09-Notes/)
 - [Quiz](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20milestone%3A%22Week%209%22%20label%3Aquiz%20)
 - [Project](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3Aproject-progress%20milestone%3A%22Week%209%22%20)
 
